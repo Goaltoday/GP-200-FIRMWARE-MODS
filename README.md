@@ -269,7 +269,8 @@ The original preset remains available as the base state.
 2. Rotate the **PARAM** knob to navigate through the available modes.
 3. Select **SCENE**, which appears after USER Mode.
 
-![Scenes mode interface](https://github.com/user-attachments/assets/a83fe754-1e95-4862-ad4d-2ab92e75261d)
+<img width="543" height="315" alt="image" src="https://github.com/user-attachments/assets/6d549e00-a2a2-4f9d-ab51-82f50066d18f" />
+
 
 #### Configure the footswitches
 
