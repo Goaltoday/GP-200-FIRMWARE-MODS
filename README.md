@@ -33,6 +33,11 @@ Special thanks to [Thomas (tntexplosivesltd)](https://github.com/tntexplosiveslt
 ## 1. What's New — Changelog
 
 
+
+### Version 0.8
+- Individual pan on each CHAIN.  **⚠️ If you don't select a true stereo block after the Chains are mixed you will lose the stereo.**
+- A new option to use the CHAIN and also the FX LOOP.
+
 ### Version 0.7.5
 - Corrected global tap tempo BUG.
 - Option to select footswitch colors.
