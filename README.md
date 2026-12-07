@@ -1,4 +1,4 @@
-# Custom Firmware 0.7 — Valeton GP-200
+# Custom Firmware 0.8 — Valeton GP-200
 
 
 <img width="480" height="272" alt="image" src="https://github.com/user-attachments/assets/b249a34f-5a11-40a7-9a11-7844d7db7aeb" />
