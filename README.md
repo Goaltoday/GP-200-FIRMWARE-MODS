@@ -1,6 +1,7 @@
 # Custom Firmware 0.7 — Valeton GP-200
 
-<img width="480" height="272" alt="Startup-0 7" src="https://github.com/user-attachments/assets/680a6dfa-a6d8-4ac6-a621-231a7d7a6d66" />
+
+<img width="480" height="272" alt="image" src="https://github.com/user-attachments/assets/b249a34f-5a11-40a7-9a11-7844d7db7aeb" />
 
 
 
@@ -35,8 +36,19 @@ Special thanks to [Thomas (tntexplosivesltd)](https://github.com/tntexplosiveslt
 
 
 ### Version 0.8
-- Individual pan on each CHAIN.  **⚠️ If you don't select a true stereo block after the Chains are mixed you will lose the stereo.**
-- A new option to use the CHAIN and also the FX LOOP.
+- Individual pan on each CHAIN.  **⚠️ If you don't select a true stereo block after the Chains are mixed you will lose the stereo.** It's on the second page of the chain menu (press global to access the pages).
+
+<img width="551" height="319" alt="image" src="https://github.com/user-attachments/assets/b5736421-827e-48c0-855f-0adde73d4eca" />
+
+
+- A new option to use the CHAIN and also the FX LOOP. It's on the FX LOOP menu, after chain.
+
+<img width="542" height="304" alt="image" src="https://github.com/user-attachments/assets/1a8dadd6-4f42-4b68-9931-2bcdd2f9fd17" />
+
+- Option on the html to get the NAM files already uploaded on the GP200. The new bin will include them. Click, give midi access to the browser and wait a little in order to get the NAM. 
+
+ <img width="961" height="135" alt="image" src="https://github.com/user-attachments/assets/812709fa-4460-45bf-8751-73b35e233a45" />
+
 
 ### Version 0.7.5
 - Corrected global tap tempo BUG.
@@ -211,9 +223,9 @@ All CHAIN operations and editing are performed directly on the GP-200.
 ![Dual Chain interface](https://github.com/user-attachments/assets/8c149a10-41b5-4bb0-94ab-26479baccfb0)
 
 4. To change the effect order, press and hold **PARAM** on an effect, then use the pedal's native effect-reordering controls.
-5. On the CHAIN screen, press **GLOBAL** to access the page containing the **BLEND**, **ALIGN**, and **Ø B** controls.
+5. On the CHAIN screen, press **GLOBAL** to access the pages containing the **BLEND**, **ALIGN**,**Ø B** and **PAN** controls.
 
-#### Dual Chain controls
+#### Dual Chain controls (page 1)
 
 | Control | Function |
 |---|---|
@@ -227,7 +239,21 @@ All CHAIN operations and editing are performed directly on the GP-200.
 - Negative values delay path B.
 - Adjust the value while listening to the combined signal.
 
+<img width="547" height="315" alt="image" src="https://github.com/user-attachments/assets/b2bfc2af-1cb7-45f8-92c5-f63e306240fa" />
+
+#### Dual Chain controls (page 2)
+
+| Control | Function |
+|---|---|
+| **PAN A** | Adjusts the PAN balance of chain  A and B. |
+| **PAN B** | Adjusts the timing alignment between the two paths. |
+
+<img width="545" height="313" alt="image" src="https://github.com/user-attachments/assets/670bfb76-46ef-4e23-8705-392b52e2aded" />
+
+
 The **PARAM** control remains available for normal parameter editing.
+
+
 
 ### 5.3. Scenes
 
