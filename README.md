@@ -36,7 +36,7 @@ Special thanks to [Thomas (tntexplosivesltd)](https://github.com/tntexplosiveslt
 
 ### Version 0.8.2
 
-* **[Public USB/MIDI Protocol Specification.](## Developers)**[ Intended to help developers build their own editors and integrations.](## Developers)
+* **Public USB/MIDI Protocol Specification**.Intended to help developers build their own editors and integrations.
 * **Optimized NAM engine with lower DSP usage and EQ controls.**
 
 ![image](assets/NAM.PNG)
@@ -279,8 +279,7 @@ The original loop remains intact, and drum synchronization is preserved.
 
 * [ Billy Tone Match](https://www.youtube.com/watch?v=EizMDRibHA4)
 * [ Alex Machado](https://www.youtube.com/watch?v=DIJpO5mAZ0A)
-
-## Developers
+* </details>
 
 <details>
 <summary><strong>Developing custom editors</strong></summary>
