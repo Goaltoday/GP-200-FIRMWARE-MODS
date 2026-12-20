@@ -285,9 +285,9 @@ The original loop remains intact, and drum synchronization is preserved.
 <summary><strong>Developing custom editors</strong></summary>
 
 I'm sharing the GP-200 Custom Firmware USB/MIDI Protocol Specification.
-<br>
-[Public Protocol](Protocol/)
-<br>
+
+[Public Protocol](https://github.com/Goaltoday/GP-200-FIRMWARE-MODS/tree/main/GP-200%20Custom%20Firmware%20USBMIDI%20Protocol)
+
 This package is intended to help developers build their own editors and integrations for desktop, web or mobile applications, without needing to reverse-engineer the communication protocol.
 
 What's included:
