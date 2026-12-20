@@ -31,22 +31,40 @@ Special thanks to [Thomas (tntexplosivesltd)](https://github.com/tntexplosiveslt
 
 ## Tutorial
 
-
 <details>
 <summary><strong>What's New</strong></summary>
 
+### Version 0.8.2
+
+* **[Public USB/MIDI Protocol Specification.](## Developers)**[ Intended to help developers build their own editors and integrations.](## Developers)
+* **Optimized NAM engine with lower DSP usage and EQ controls.**
+
+![image](assets/NAM.PNG)
+
+* **True Stereo for all five Chorus models.** There is a new parameter to choose between Stereo In off ( stock version) and On ( true stereo).
+
+![image](assets/MOD.png)
+
+* **New True Stereo Parametric EQ.** Same algorith as the global EQ.
+
+![image](assets/EQ.png)
+
+* **Adjustable footswitch Hold Time.** 0,5-1-1,5 (stock). Selectable on footswith menu.
+
+![image](assets/hold.png)
+
+* Smoother preset and scene switching. *Thanks Theo Mendes!!*
+* General Bug fixes and stability improvements.
+
 ### Version 0.8.1
 
-* **Improved looper.** 
-    * Sync the recording start or stop to the bar or beat. 
-    * Better workflow for the Undo/Redo function. 
+* **Improved looper.**
+    * Sync the recording start or stop to the bar or beat.
+    * Better workflow for the Undo/Redo function.
     * New sync auto mode that calculates the bpm of an recorded loop.
-
-
 * **Drum pattern editor.** Grid editor for the pattern.
-
-  ![Drum pattern editor](assets/grid%20editor.jfif)
-
+<br>
+    ![Drum pattern editor](assets/grid%20editor.jfif)
 * Minor bug fixes. Fixed Scene switching after moving the CHAIN split and improved Delay selection based on available memory.
 
 ### Version 0.8
@@ -216,7 +234,6 @@ Each guide walks you through an example on the GP-200, with screenshots showing 
 * Load NAM A2 files when generating the custom firmware or use the [Custom editor](https://github.com/Goaltoday/GP200_Custom_Editor)
 * [NAM A2 lite](docs/NAM.md) — Select the NAM on the family selector and chose the loaded NAM.
 
-
 ### Presets and signal routing
 
 * [Universal Blocks](docs/effect-blocks.md) — It is possible to use any block to load a family of effects.
@@ -233,15 +250,13 @@ Each guide walks you through an example on the GP-200, with screenshots showing 
 
 ### Looper. **New sync modes**
 
-
 ![](assets/syncmodes.PNG)
 
 * [Looper Sync On and Undo/Redo](docs/sync-on.md) — Record to the preset tempo, choose Bar or Beat timing, and use Undo and Redo on overdubs.
 * [Looper Sync Auto](docs/sync-auto.md) — Record a phrase at your own pace, correct the bar count and sync the drums to the loop.
-  
-<br>
-### New Undo / Redo — Footswitch A
 
+
+### New Undo / Redo — Footswitch A
 
 * **Tap A while overdubbing:** Discards the entire current overdub, even if it spans multiple loop cycles, and automatically restarts recording at the beginning of the next cycle.
 * **Tap A during playback:** Removes the last recorded overdub.
@@ -259,14 +274,34 @@ The original loop remains intact, and drum synchronization is preserved.
 
 </details>
 
-
 <details>
 <summary><strong>Third party how-to videos</strong></summary>
 
-
-
-
 * [ Billy Tone Match](https://www.youtube.com/watch?v=EizMDRibHA4)
-* [ Alex Machado](https://www.youtube.com/watch?v=DIJpO5mAZ0A) 
+* [ Alex Machado](https://www.youtube.com/watch?v=DIJpO5mAZ0A)
+
+## Developers
+
+<details>
+<summary><strong>Developing custom editors</strong></summary>
+
+I'm sharing the GP-200 Custom Firmware USB/MIDI Protocol Specification.
+<br>
+[Public Protocol](Protocol/)
+<br>
+This package is intended to help developers build their own editors and integrations for desktop, web or mobile applications, without needing to reverse-engineer the communication protocol.
+
+What's included:
+
+* USB/MIDI SysEx communication and message encoding.
+* Preset management, effects, parameters and routing.
+* Scenes, CHAIN, branch panning and FX Loop.
+* NAM, IR and SnapTone management.
+* Drum patterns, global settings and MIDI controls.
+* Machine-readable catalogs, message examples and reference implementations in Python and JavaScript.
+
+The specification targets Custom Firmware 0.8.2 and will be updated as the firmware evolves. It focuses exclusively on external communication and editor interoperability.
+
+</details>
 
 </details>
