@@ -19,10 +19,11 @@ Special thanks to [Thomas (tntexplosivesltd)](https://github.com/tntexplosiveslt
 
 ## Features
 
+* **FX LAB** Develop and install your own custom effects. 
 * **Native NAM support** lets you load up to 32 compatible 48 kHz NAM A2 Lite models.
 * **Universal Blocks** expand the available effect combinations and routing options.
 * **Dual Chain** runs two parallel signal paths with independent panning and can be used alongside the FX Loop.
-* **Scenes** let you switch between four effect states within a single preset.
+* **Scenes** let you switch between 8 effect states within a single preset. Also can combine controls from Patch, Stomp and User in a single Scenes layout.
 * **Reduced gap** between preset changes.
 * **Trails** on scene mode and patch mode (with some limitations).
 * **DSP Load (%) indicator**
@@ -33,6 +34,16 @@ Special thanks to [Thomas (tntexplosivesltd)](https://github.com/tntexplosiveslt
 
 <details>
 <summary><strong>What's New</strong></summary>
+
+## Version 0.8.4
+
+- **FX Lab integration**. Develop and install your own custom effects.
+- **Updated scenes mode**. 8 Scenes per preset + BASE, MIDI control and  can combine controls from Patch, Stomp and User in a single Scenes layout.
+- **Drop Tune** effect from the openrig TONEX mod.
+- NAM hardware knob controls.
+- Real-time color-coded DSP meter and DSP overload protection inspired by GPFORGE mod. Limits at 95% DSP usage.
+- Improved stereo delays, bypass and trails
+- Memory optimizations and bug fixes
 
 ### Version 0.8.2
 
@@ -229,6 +240,17 @@ Repeat the installation procedure using the **official Valeton GP-200 stock BIN*
 
 Each guide walks you through an example on the GP-200, with screenshots showing which buttons to press and which knobs to turn. A derived version of the [GP200 emulator](https://github.com/jonaspimenteldev/valeton-gp-200-rom-emulator) from [Jonas Pimentel](https://github.com/jonaspimenteldev) has been used to explain the functions.
 
+### FX Lab — Create and install your own effects
+
+* [FX Lab Open SDK 1.0](FXLab-Open-SDK-1.0/) — Develop your own effects in C, compile them into `.fxlab` files and test their audio quality, memory usage and estimated DSP consumption.
+* **Install with the browser loader** — Open the included `FXLab-USB.html`, connect your GP-200 via USB, select a `.fxlab` file and choose a factory effect to replace.
+* **Install with the [Custom Editor](https://github.com/Goaltoday/GP200_Custom_Editor)** — Connect your GP-200 via USB in normal mode, click **Load FX Lab**, then **Browse…** to select a `.fxlab` file. Choose a destination, click **Install effect** and wait for verification.
+* **Use your new effect** — Once installed, the effect is available in the selected position, just like a native effect, and remains installed after restarting the GP-200.
+* **Getting started** — The SDK includes an automatic installer, seven example projects, a precompiled Drop Tune effect and an illustrated PDF guide.
+* [Step-by-step FX Lab guide](docs/fxlab.md) — Choose a destination, install an effect and try it on your GP-200.
+
+**Note:** Only use effects from trusted sources and back up your presets before replacing any effect.
+
 ### NAM A2 lite
 
 * Load NAM A2 files when generating the custom firmware or use the [Custom editor](https://github.com/Goaltoday/GP200_Custom_Editor)
@@ -243,7 +265,7 @@ Each guide walks you through an example on the GP-200, with screenshots showing 
 
 ### Scenes and footswitches
 
-* [Scenes](docs/scenes.md) — Assign footswitches, capture up to 4 variations of a preset and switch between them and the base sound.
+* [Scenes](docs/scenes.md) — Assign footswitches, capture up to 8 variations of a preset and switch between them and the base sound.
 * [Footswitch LED colors](docs/led-colors.md) — Preview a different color for each switch, save your choices or cancel a change.
 
   <img src="docs/images/scenes/05.png" width="480" alt="Capturing Scene A by holding FS4 and tapping FS5">
@@ -279,7 +301,8 @@ The original loop remains intact, and drum synchronization is preserved.
 
 * [ Billy Tone Match](https://www.youtube.com/watch?v=EizMDRibHA4)
 * [ Alex Machado](https://www.youtube.com/watch?v=DIJpO5mAZ0A)
-* </details>
+
+</details>
 
 <details>
 <summary><strong>Developing custom editors</strong></summary>
@@ -303,4 +326,3 @@ The specification targets Custom Firmware 0.8.2 and will be updated as the firmw
 
 </details>
 
-</details>
